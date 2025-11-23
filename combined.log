@@ -1,0 +1,44 @@
+{"level":"info","message":"Database synced","timestamp":"2025-11-22T18:32:14.413Z"}
+{"level":"info","message":"Server running on port 3000","timestamp":"2025-11-22T18:32:14.420Z"}
+{"level":"info","message":"GET /api/employees","timestamp":"2025-11-22T18:32:54.573Z"}
+{"level":"info","message":"GET /api/teams","timestamp":"2025-11-22T18:32:54.608Z"}
+{"level":"info","message":"GET /api/employees","timestamp":"2025-11-22T18:32:54.625Z"}
+{"level":"info","message":"GET /api/teams","timestamp":"2025-11-22T18:32:54.637Z"}
+{"level":"info","message":"GET /api/teams","timestamp":"2025-11-22T18:32:59.109Z"}
+{"level":"info","message":"GET /api/teams","timestamp":"2025-11-22T18:32:59.129Z"}
+{"level":"info","message":"GET /api/employees","timestamp":"2025-11-22T18:33:00.291Z"}
+{"level":"info","message":"GET /api/teams","timestamp":"2025-11-22T18:33:00.303Z"}
+{"level":"info","message":"GET /api/employees","timestamp":"2025-11-22T18:33:00.324Z"}
+{"level":"info","message":"GET /api/teams","timestamp":"2025-11-22T18:33:00.348Z"}
+{"level":"info","message":"POST /api/auth/register","timestamp":"2025-11-22T18:33:26.409Z"}
+{"level":"info","message":"User registered: karthik@gmail.com","timestamp":"2025-11-22T18:33:26.567Z"}
+{"level":"info","message":"POST /api/auth/login","timestamp":"2025-11-22T18:33:30.483Z"}
+{"level":"info","message":"GET /api/employees","timestamp":"2025-11-22T18:33:33.952Z"}
+{"level":"info","message":"GET /api/teams","timestamp":"2025-11-22T18:33:33.966Z"}
+{"level":"info","message":"GET /api/employees","timestamp":"2025-11-22T18:33:33.986Z"}
+{"level":"info","message":"GET /api/teams","timestamp":"2025-11-22T18:33:33.995Z"}
+{"level":"info","message":"POST /api/employees","timestamp":"2025-11-22T18:34:07.774Z"}
+{"level":"info","message":"GET /api/employees","timestamp":"2025-11-22T18:34:07.804Z"}
+{"level":"info","message":"GET /api/teams","timestamp":"2025-11-22T18:34:18.594Z"}
+{"level":"info","message":"GET /api/teams","timestamp":"2025-11-22T18:34:18.614Z"}
+{"level":"info","message":"POST /api/teams","timestamp":"2025-11-22T18:34:36.446Z"}
+{"level":"info","message":"GET /api/teams","timestamp":"2025-11-22T18:34:36.472Z"}
+{"level":"info","message":"GET /api/employees","timestamp":"2025-11-22T18:34:38.361Z"}
+{"level":"info","message":"GET /api/teams","timestamp":"2025-11-22T18:34:38.370Z"}
+{"level":"info","message":"GET /api/employees","timestamp":"2025-11-22T18:34:38.390Z"}
+{"level":"info","message":"GET /api/teams","timestamp":"2025-11-22T18:34:38.401Z"}
+{"level":"info","message":"POST /api/employees/1/assign","timestamp":"2025-11-22T18:34:43.508Z"}
+{"level":"info","message":"GET /api/employees","timestamp":"2025-11-22T18:34:43.544Z"}
+{"level":"info","message":"Database synced","timestamp":"2025-11-23T07:05:11.480Z"}
+{"level":"info","message":"Server running on port 3000","timestamp":"2025-11-23T07:05:11.489Z"}
+{"level":"info","message":"POST /api/auth/register","timestamp":"2025-11-23T07:06:07.127Z"}
+{"level":"info","message":"User registered: karthik","timestamp":"2025-11-23T07:06:07.284Z"}
+{"level":"info","message":"POST /api/auth/login","timestamp":"2025-11-23T07:06:11.455Z"}
+{"level":"info","message":"GET /api/employees","timestamp":"2025-11-23T07:06:21.085Z"}
+{"level":"info","message":"GET /api/teams","timestamp":"2025-11-23T07:06:21.105Z"}
+{"level":"info","message":"GET /api/employees","timestamp":"2025-11-23T07:06:21.172Z"}
+{"level":"info","message":"GET /api/teams","timestamp":"2025-11-23T07:06:21.183Z"}
+{"level":"info","message":"POST /api/employees/1/assign","timestamp":"2025-11-23T07:06:36.621Z"}
+{"level":"info","message":"GET /api/employees","timestamp":"2025-11-23T07:06:36.658Z"}
+{"level":"info","message":"GET /api/teams","timestamp":"2025-11-23T07:06:43.234Z"}
+{"level":"info","message":"GET /api/teams","timestamp":"2025-11-23T07:06:43.252Z"}
